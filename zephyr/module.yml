@@ -4,3 +4,4 @@ build:
   cmake: modules/libmicroros
   settings:
     board_root: .
+    snippet_root: .
