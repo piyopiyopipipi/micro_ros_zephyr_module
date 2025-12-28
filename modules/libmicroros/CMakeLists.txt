@@ -54,6 +54,12 @@ externalproject_add(libmicroros_project
 
 zephyr_link_libraries(${MICROROS_DIR}/libmicroros.a)
 
+# Link C library again after libmicroros.a to resolve standard C functions
+zephyr_link_libraries(-Wl,--start-group)
+zephyr_link_libraries(c)
+zephyr_link_libraries(m)
+zephyr_link_libraries(-Wl,--end-group)
+
 zephyr_interface_library_named(microros)
 add_dependencies(microros libmicroros_project)
 target_include_directories(microros INTERFACE ${MICROROS_DIR}/include)

@@ -24,7 +24,7 @@
 #include <stdbool.h>
 
 #define RING_BUF_SIZE 2048
-#define UART_NODE DT_NODELABEL(usart1)
+#define UART_NODE DT_NODELABEL(uart1)
 
 char uart_in_buffer[RING_BUF_SIZE];
 char uart_out_buffer[RING_BUF_SIZE];
