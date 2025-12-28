@@ -1,0 +1,6 @@
+name: micro_ros_zephyr_module
+build:
+  kconfig: modules/libmicroros/Kconfig
+  cmake: modules/libmicroros
+  settings:
+    board_root: .
